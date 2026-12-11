@@ -46,7 +46,6 @@ E-Commerce-Purchase-Predictor/
 ├── ecommerce_purchase_data.csv
 ├── ecommerce_purchase_predictor.py
 ├── README.md
-└── requirements.txt
 ```
 
 ## ⚙️ Machine Learning Workflow
